@@ -1,6 +1,6 @@
 // PERSONALIZACIÓN: reemplazá este valor por el número de WhatsApp que recibirá las confirmaciones.
- // Formato internacional, solo números. Ejemplo: 5491123456789
-const WHATSAPP_NUMBER = "5491130672882";
+// Formato internacional, solo números. Ejemplo: 5491123456789
+const WHATSAPP_NUMBER = "549XXXXXXXXXX";
 
 const eventDate = new Date("2027-02-13T21:30:00-03:00").getTime();
 const $ = (id) => document.getElementById(id);
@@ -56,6 +56,19 @@ musicButton.addEventListener("click", async () => {
     musicButton.setAttribute("aria-pressed", "false");
     $("music-label").textContent = "ACTIVAR MÚSICA";
   }
+});
+
+// Copiar Alias de regalos
+$("copy-alias-btn").addEventListener("click", async () => {
+  const alias = $("gift-alias").textContent.trim();
+  const feedback = $("copy-feedback");
+  try {
+    await navigator.clipboard.writeText(alias);
+    feedback.textContent = "¡Alias copiado al portapapeles! ✦";
+  } catch {
+    feedback.textContent = "No se pudo copiar automático. Alias: " + alias;
+  }
+  setTimeout(() => { feedback.textContent = ""; }, 3000);
 });
 
 // Confirmación por WhatsApp.
