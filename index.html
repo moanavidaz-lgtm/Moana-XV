@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09051a">
+  <meta name="description" content="Estás invitado a los 15 de Moana. 13 de febrero de 2027.">
+  <title>Moana | Mis 15</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <span class="topbar-mark">M<span>✦</span></span>
+    <span class="topbar-label">UNA NOCHE PARA BRILLAR</span>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <p class="eyebrow reveal">ESTÁS INVITADO/A A UNA NOCHE INOLVIDABLE</p>
+
+      <div class="hero-frame reveal">
+        <span class="frame-corner corner-tl"></span>
+        <span class="frame-corner corner-tr"></span>
+        <span class="frame-corner corner-bl"></span>
+        <span class="frame-corner corner-br"></span>
+
+        <div class="hero-photo-wrapper">
+          <img src="moana.png" alt="Moana" class="hero-photo">
+          <div class="hero-photo-glow" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-title-block">
+          <p class="pretitle">MIS</p>
+          <h1 class="neon-title">15</h1>
+          <p class="hero-name">MOANA</p>
+        </div>
+      </div>
+
+      <p class="hero-subtitle reveal">Una noche mágica. Una nueva historia.<br>Y vos, siendo parte.</p>
+      <a class="scroll-cue" href="#detalles" aria-label="Ver detalles de la fiesta">↓</a>
+    </section>
+
+    <section class="section details-section" id="detalles">
+      <p class="eyebrow reveal">GUARDÁ LA FECHA</p>
+      <h2 class="section-title reveal">La celebración</h2>
+      <div class="detail-grid">
+        <article class="detail-card reveal">
+          <span class="detail-icon">✧</span>
+          <p class="detail-label">FECHA</p>
+          <h3>13 FEB</h3>
+          <p>Sábado · 2027</p>
+        </article>
+        <article class="detail-card reveal">
+          <span class="detail-icon">◷</span>
+          <p class="detail-label">HORARIO</p>
+          <h3>21:30</h3>
+          <p>Hasta las 5:30 hs</p>
+        </article>
+        <article class="detail-card reveal">
+          <span class="detail-icon">⌖</span>
+          <p class="detail-label">LUGAR</p>
+          <h3>JANOS</h3>
+          <p>Morón, Buenos Aires</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section countdown-section">
+      <p class="eyebrow reveal">LA CUENTA REGRESIVA COMIENZA</p>
+      <h2 class="section-title reveal">Falta muy poco</h2>
+      <div class="countdown reveal" aria-label="Cuenta regresiva">
+        <div><strong id="days">000</strong><span>DÍAS</span></div>
+        <i>:</i>
+        <div><strong id="hours">00</strong><span>HORAS</span></div>
+        <i>:</i>
+        <div><strong id="minutes">00</strong><span>MIN</span></div>
+        <i>:</i>
+        <div><strong id="seconds">00</strong><span>SEG</span></div>
+      </div>
+      <p id="countdown-message" class="countdown-message">Prepará tu mejor energía ✦</p>
+    </section>
+
+    <section class="section location-section">
+      <p class="eyebrow reveal">NOS ENCONTRAMOS EN</p>
+      <h2 class="section-title reveal">Janos Morón</h2>
+      <p class="address reveal">Av. Pres. Perón 4852<br>B1708 Morón, Provincia de Buenos Aires</p>
+      <a class="neon-button reveal" target="_blank" rel="noopener noreferrer"
+         href="https://www.google.com/maps/search/?api=1&query=Janos+Moron%2C+Av.+Pres.+Peron+4852%2C+Moron%2C+Buenos+Aires">
+        <span>⌖</span> CÓMO LLEGAR
+      </a>
+    </section>
+
+    <section class="section info-section" id="dresscode">
+      <p class="eyebrow reveal">¿QUÉ ME PONGO?</p>
+      <h2 class="section-title reveal">Dress Code</h2>
+      <div class="info-card reveal">
+        <span class="detail-icon">✦</span>
+        <h3>ELEGANTE</h3>
+        <p class="info-copy">Vení con tu mejor look para brillar toda la noche. Por favor, te pedimos evitar los colores <strong>blanco, fucsia y plateado</strong>.</p>
+        <div class="palette-dots" aria-label="Colores a evitar">
+          <span class="dot dot-avoid" style="--dot-color: #ffffff;" title="Evitar blanco"></span>
+          <span class="dot dot-avoid" style="--dot-color: #ff3cac;" title="Evitar fucsia"></span>
+          <span class="dot dot-avoid" style="--dot-color: #c0c0c0;" title="Evitar plateado"></span>
+        </div>
+        <p class="small-note">Colores reservados</p>
+      </div>
+    </section>
+
+    <section class="section info-section" id="regalos">
+      <p class="eyebrow reveal">LLUVIA DE SOBRES</p>
+      <h2 class="section-title reveal">Regalos</h2>
+      <div class="info-card reveal">
+        <span class="detail-icon">◈</span>
+        <h3>TU PRESENCIA ES LO MAS IMPORTANTE</h3>
+        <p class="info-copy">No hace falta nada más que tu presencia (pero si querés, acá está el alias)</p>
+        <div class="alias-box">
+          <span id="gift-alias">moacumple15</span>
+          <button class="copy-button" id="copy-alias-btn" type="button">COPIAR</button>
+        </div>
+        <p class="small-note" id="copy-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section rsvp-section">
+      <div class="rsvp-panel reveal">
+        <p class="eyebrow">TU PRESENCIA LO HACE ESPECIAL</p>
+        <h2 class="section-title">¿Venís?</h2>
+        <p class="rsvp-copy">Confirmá tu asistencia. Si tenés alguna restricción alimentaria (celíaco/a, vegetariano/a, etc.), avisame en el mensaje.</p>
+        <button class="neon-button" id="rsvp-button" type="button">CONFIRMAR ASISTENCIA <span>↗</span></button>
+        <p class="small-note">La confirmación se envía por WhatsApp.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>CON CARIÑO, <span>MOANA</span></p>
+    <p class="footer-date">13 · 02 · 2027</p>
+  </footer>
+
+  <button class="music-button" id="music-button" type="button" aria-pressed="false">
+    <span class="music-icon">♫</span><span id="music-label">ACTIVAR MÚSICA</span>
+  </button>
+  <audio id="background-music" src="musica.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
