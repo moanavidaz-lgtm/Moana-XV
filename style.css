@@ -74,6 +74,15 @@ body::after {
     rgba(255, 60, 172, 0.12) 55%,
     transparent 65%
   );
+  #shimmer-wall {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  display: block;
+  background: #0b0c10;
+}
   animation: shimmerSweep 7.5s ease-in-out infinite;
 }
 .ambient { position: fixed; width: 420px; height: 420px; border-radius: 50%; filter: blur(120px); opacity: .18; pointer-events: none; z-index: -1; }
